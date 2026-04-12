@@ -16,6 +16,7 @@ services:
       - INIT_HOST=${INIT_HOST}
       - INIT_PORT=4500
       - INIT_DNS=${INIT_DNS}
+      - INIT_ALLOWED_IPS=${INIT_ALLOWED_IPS}
     networks:
       - wg-easy
 
