@@ -5,7 +5,7 @@ services:
     container_name: wg-easy
     restart: unless-stopped
     ports:
-      - "123:51820/udp"
+      - "4500:51820/udp"
     volumes:
       - ${DOCKER_VOLUMES}/wg-easy:/etc/wireguard
       - /lib/modules:/lib/modules:ro
