@@ -5,7 +5,7 @@ services:
     container_name: wg-easy
     restart: unless-stopped
     ports:
-      - "4500:51820/udp"
+      - "4500:4500/udp"
     volumes:
       - ${DOCKER_VOLUMES}/wg-easy:/etc/wireguard
       - /lib/modules:/lib/modules:ro
@@ -14,7 +14,7 @@ services:
       - INIT_USERNAME=${INIT_USERNAME}
       - INIT_PASSWORD=${INIT_PASSWORD}
       - INIT_HOST=${INIT_HOST}
-      - INIT_PORT=51820
+      - INIT_PORT=4500
       - INIT_DNS=${INIT_DNS}
     networks:
       - wg-easy
