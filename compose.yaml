@@ -25,6 +25,7 @@ services:
       - ALL
     cap_add:
       - NET_ADMIN
+      - NET_RAW
       - SYS_MODULE
     sysctls:
       - net.ipv4.ip_forward=1
