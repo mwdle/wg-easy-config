@@ -19,6 +19,9 @@ services:
     networks:
       - wg-easy
 
+    tmpfs:
+      - /tmp
+      - /run
     security_opt:
       - no-new-privileges:true
     cap_drop:
