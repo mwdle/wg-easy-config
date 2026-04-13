@@ -41,6 +41,13 @@ services:
     logging:
       driver: journald
 
+    deploy:
+      resources:
+        limits:
+          cpus: 0.5
+          memory: 512M
+          pids: 32
+
 networks:
   wg-easy:
     external: true
